@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0680-valid-palindrome-ii) |
+| [0696-count-binary-substrings](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0696-count-binary-substrings) |
 | [0844-backspace-string-compare](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0925-long-pressed-name) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0680-valid-palindrome-ii](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0680-valid-palindrome-ii) |
+| [0696-count-binary-substrings](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0696-count-binary-substrings) |
 | [0832-flipping-an-image](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/hsp2028/leetcode-dsa-practice/tree/master/0876-middle-of-the-linked-list) |
